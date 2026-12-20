@@ -1,12 +1,12 @@
 # Wild Wings — Discovery Collection
 
-V11 design, scan-only edition, prepared as a static Vercel project. The design is retained, with automatic camera opening and no demo unlock or manual start button. Four AI-generated species illustrations are included locally; they are not photographs of the individual resident birds. Confirm resident identities and replace with approved photos before a public launch. The logo and supplied Celtica font are retained from V11 with its existing embedded licence.
+V12 design, scan-only edition, prepared as a static Vercel project. The design is retained, with automatic camera opening and no demo unlock or manual start button. Four AI-generated species illustrations are included locally; they are not photographs of the individual resident birds. Confirm resident identities and replace with approved photos before a public launch. The logo and supplied Celtica font are retained from V11 with its existing embedded licence.
 
 ## Deploy
 
-Extract this ZIP. Upload the contents of `wild-wings-vercel/` to a new GitHub repository. Import that repository at https://vercel.com/new. Select Other as the framework preset, leave the build command blank, and use `public` for the output directory. Deploy. Alternatively, with Node.js installed, run `npx vercel --prod` in the extracted project folder. Sign in and follow the prompts.
+Extract this ZIP. Upload the contents of `wild-wings-vercel-v12/` to a new GitHub repository. Import that repository at https://vercel.com/new. Select Other as the framework preset, leave the build command blank, and use `public` for the output directory. Deploy. Alternatively, with Node.js installed, run `npx vercel --prod` in the extracted project folder. Sign in and follow the prompts.
 
-No build step, backend, database, environment variables or API keys are required. The QR scanner uses the browser BarcodeDetector where supported, and the existing jsQR 1.4.0 CDN fallback otherwise. HTTPS and camera permission are required for live scanning.
+No build step, backend, database, environment variables or API keys are required. The individual bird cards include a Sponsor this bird button that opens an informational placeholder, not a payment flow. The QR scanner uses the browser BarcodeDetector where supported, and the existing jsQR 1.4.0 CDN fallback otherwise. HTTPS and camera permission are required for live scanning.
 
 ## Test
 
