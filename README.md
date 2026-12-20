@@ -1,6 +1,6 @@
 # Wild Wings — Discovery Collection
 
-V11 prototype, prepared as a static Vercel project. The design and interaction code are retained. Four AI-generated species illustrations are included locally; they are not photographs of the individual resident birds. Confirm resident identities and replace with approved photos before a public launch. The logo and supplied Celtica font are retained from V11 with its existing embedded licence.
+V11 design, scan-only edition, prepared as a static Vercel project. The design is retained, with automatic camera opening and no demo unlock or manual start button. Four AI-generated species illustrations are included locally; they are not photographs of the individual resident birds. Confirm resident identities and replace with approved photos before a public launch. The logo and supplied Celtica font are retained from V11 with its existing embedded licence.
 
 ## Deploy
 
@@ -10,6 +10,6 @@ No build step, backend, database, environment variables or API keys are required
 
 ## Test
 
-Use the deployed HTTPS URL on a real phone. Tap a locked bird and choose Start camera, then scan its matching QR code. Plain-text QR values: Logan `WW001`, Mumbles `WW002`, Rosie `WW003`, Harriet `WW004`. The existing UNLOCK DEMO link is retained. Progress is saved in browser local storage. This is a demonstration, not a secure proof-of-presence system. Physical camera behaviour must be tested on the target devices.
+Use the deployed HTTPS URL on a real phone. Tap a locked bird to open the camera automatically, then scan its matching QR code. Plain-text QR values: Logan `WW001`, Mumbles `WW002`, Rosie `WW003`, Harriet `WW004`. The scanner has only a Back to collection button. Progress is saved in browser local storage. This is a demonstration, not a secure proof-of-presence system. Physical camera behaviour must be tested on the target devices.
 
 For a local preview, run `python -m http.server 8000 --directory public` and visit http://localhost:8000.
